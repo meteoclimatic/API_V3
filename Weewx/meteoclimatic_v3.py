@@ -1,7 +1,8 @@
-# Copyright 2024 
+# Copyright 2026 
 # derived from wns.py by Johanna Roedenbeck, which was
 # derived from the Windy driver by Matthew Wall
 # thanks to Gary and Tom Keffer from Weewx development group
+# Version 0.2
 
 """
 This is a weewx extension that uploads data to Meteoclimatic (v3 API)
