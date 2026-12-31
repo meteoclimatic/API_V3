@@ -7,7 +7,7 @@
 """
 This is a weewx extension that uploads data to Meteoclimatic (v3 API)
 
-https://www.meteoclimatic.net
+https://meteoclimatic.com
 
 Data is sent as a JSON payload in a HTTP POST request to
 
