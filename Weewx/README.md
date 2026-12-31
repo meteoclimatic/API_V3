@@ -1,11 +1,37 @@
+Uploader para el envío de datos a Meteoclimatic desde Weewx
+
+Copyright 2026 Jose A. Garcia-Tenorio
+# derived from wns.py by Johanna Roedenbeck, which was
+# derived from the Windy driver by Matthew Wall
+# thanks to Gary and Tom Keffer from Weewx development group
+
+Envía datos a Meteoclimatic, usando la API V3 en el momento de añadirse un registro a la base de datos de Weewx. 
+
+No necesita generar plantillas. El envío se hace directamente sin necesidad de scripts ejecutados desde cron.
+
+Los datos enviados en la versión 0.2 son:
+
+- Temperatura (último dato, máximos y mínimos diario, mensual y anual)
+- Humedad (último dato, máximos y mínimos diario, mensual y anual)
+- Presión atmosférica (último dato, máximos y mínimos diario, mensual y anual)
+- Viento (última lectura)
+- Azimut viento (última lectura)
+- Racha de viento (máximos y mínimos diario, mensual y anual)
+- Precipitación (precipitación acumulada diaria, mensual y anual)
+- Radiación Solar (último dato, máximos y mínimos diario, mensual y anual)
+- UVI (último dato, máximos y mínimos diario, mensual y anual)
+- PM1 (último dato, máximos y mínimos diario, mensual y anual)
+- PM2.5 (último dato, máximos y mínimos diario, mensual y anual)
+- PM10 (último dato, máximos y mínimos diario, mensual y anual)
+
+<h2>Instrucciones</h2>
+
 1.- Descarga el uploader y copia el archivo meteoclimatic_v3.py en el directorio /etc/weewx/bin/user (si usas un sistema de instalación de Weewx diferente a Debian, consulta el directorio correcto en la documentación de Weewx)<br>
 2.- Para Weewx con<br>
     <code>sudo systemctl stop weewx</code><br>
 3.- Edita el fichero de configuración. Instrucciones más abajo.<br>
 4.- Arranca Weewx con<br>
     <code>sudo systemctl start weewx<br>
- 
-
 
 <h2>Configuración de Weewx</h2>
 
