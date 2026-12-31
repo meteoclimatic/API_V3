@@ -3,7 +3,7 @@ Uploader para el envío de datos a Meteoclimatic desde Weewx
 Copyright 2026 Jose A. Garcia-Tenorio
 # derived from wns.py by Johanna Roedenbeck, which was
 # derived from the Windy driver by Matthew Wall
-# thanks to Gary and Tom Keffer from Weewx development group
+
 
 Envía datos a Meteoclimatic, usando la API V3 en el momento de añadirse un registro a la base de datos de Weewx. 
 
