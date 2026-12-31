@@ -11,7 +11,7 @@ https://www.meteoclimatic.net
 
 Data is sent as a JSON payload in a HTTP POST request to
 
-    https://api.m11c.net/v3/station/wxupdate
+    https://api.meteoclimatic.com/v3/station/wxupdate
 
 The station code travels inside the JSON payload (field 'stationcode'),
 together with the current timestamp in ISO-8601 UTC format (field 'TS')
@@ -113,7 +113,7 @@ except ImportError:
 class MeteoclimaticV3(weewx.restx.StdRESTful):
     """Upload data to Meteoclimatic using the v3 JSON API"""
 
-    DEFAULT_URL = 'https://api.m11c.net/v3/station/wxupdate'
+    DEFAULT_URL = 'https://api.meteoclimatic.com/v3/station/wxupdate'
 
     def __init__(self, engine, cfg_dict):
         super(MeteoclimaticV3, self).__init__(engine, cfg_dict)
