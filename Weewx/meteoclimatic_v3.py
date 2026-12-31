@@ -25,7 +25,7 @@ Minimal configuration
         enable = true
         station_id = your Meteoclimatic station code
         api_key = your Meteoclimatic APIkey
-        skip_upload = false
+        log_success = true
         log_url = false
 
 """
