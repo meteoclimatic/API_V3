@@ -27,6 +27,7 @@ En la sección [Engine][[Services] debéis añadir, al final de restful_services
 
 Os debe quedar así.
 
+<code>
 [Engine]
     # This section specifies which services should be run and in what order.
     
@@ -38,3 +39,4 @@ Os debe quedar así.
         archive_services = weewx.engine.StdArchive
         restful_services = weewx.restx.StdStationRegistry, weewx.restx.StdWunderground, weewx.restx.StdPWSweather, weewx.restx.StdCWOP, weewx.restx.StdWOW, weewx.restx.StdWOWBE, weewx.restx.StdAWEKAS, user.mqtt.MQTT, user.windy.Windy, user.wcloud.WeatherCloud, user.meteoclimatic_v3.MeteoclimaticV3
         report_services = weewx.engine.StdPrint, weewx.engine.StdReport
+</code>
