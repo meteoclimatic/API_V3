@@ -1,6 +1,6 @@
 Uploader para el envío de datos a Meteoclimatic desde Weewx
 
-Copyright 2026 Jose A. Garcia-Tenorio
+Copyright 2026 Jose A. Garcia-Tenorio<br>
 <b>derived from wns.py by Johanna Roedenbeck, which was
 derived from the Windy driver by Matthew Wall</b>
 
