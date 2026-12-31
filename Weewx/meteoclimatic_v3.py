@@ -1,7 +1,7 @@
 # Copyright 2026 Jose A. Garcia-Tenorio
 # derived from wns.py by Johanna Roedenbeck, which was
 # derived from the Windy driver by Matthew Wall
-# thanks to Gary and Tom Keffer from Weewx development group
+
 # Version 0.2
 
 """
